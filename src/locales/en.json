@@ -37,11 +37,26 @@
     "sectionHeading": "What can you get \nhelp with?",
     "sectionBody": "The everyday things that pile up faster than \nyou can get to them. Cleaning, gardening, \nmoving, and the rest. Whatever it is, \nsomeone nearby can probably do it.",
     "cards": [
-      { "title": "Errands",              "desc": "Shop runs, parcel returns, pickups and the small jobs that pile up." },
-      { "title": "Gardening",            "desc": "Lawn care, planting, weeding, hedge trimming and seasonal garden work." },
-      { "title": "Moving and transport", "desc": "Packing, lifting, loading, or getting things from one place to another." },
-      { "title": "Cleaning",             "desc": "Deep cleaning, regular house keeping, and moving out cleans." },
-      { "title": "Outdoor",              "desc": "Patio cleaning, gutter clearing, and exterior house maintenance." }
+      {
+        "title": "Errands",
+        "desc": "Shop runs, parcel returns, pickups and the small jobs that pile up."
+      },
+      {
+        "title": "Gardening",
+        "desc": "Lawn care, planting, weeding, hedge trimming and seasonal garden work."
+      },
+      {
+        "title": "Moving and transport",
+        "desc": "Packing, lifting, loading, or getting things from one place to another."
+      },
+      {
+        "title": "Cleaning",
+        "desc": "Deep cleaning, regular house keeping, and moving out cleans."
+      },
+      {
+        "title": "Baby sitting",
+        "desc": "Help with childcare, including supervision and engaging activities."
+      }
     ],
     "moreTitle": "and so\nmuch more.",
     "moreBody": "Whatever the task, we've got someone for it."
@@ -53,16 +68,48 @@
     "krafterTab": "Krafter",
     "findKrafter": "Find a Krafter",
     "client": [
-      { "id": "01", "title": "Say what you need.",  "description": "Describe the task and where you are." },
-      { "id": "02", "title": "See who is nearby.",  "description": "Browse verified Krafters close to you, with their skills, languages, availability and reviews." },
-      { "id": "03", "title": "Talk it through.",    "description": "Message directly and agree on scope, timing and price before anything is confirmed." },
-      { "id": "04", "title": "Get it done.",        "description": "Book the slot and get on with your day." }
+      {
+        "id": "01",
+        "title": "Say what you need.",
+        "description": "Describe the task and where you are."
+      },
+      {
+        "id": "02",
+        "title": "See who is nearby.",
+        "description": "Browse verified Krafters close to you, with their skills, languages, availability and reviews."
+      },
+      {
+        "id": "03",
+        "title": "Talk it through.",
+        "description": "Message directly and agree on scope, timing and price before anything is confirmed."
+      },
+      {
+        "id": "04",
+        "title": "Get it done.",
+        "description": "Book the slot and get on with your day."
+      }
     ],
     "krafter": [
-      { "id": "01", "title": "Sign up and add skills.",  "description": "Create your profile and let people know what you can do." },
-      { "id": "02", "title": "Find available krafts.",   "description": "Browse the marketplace or get booked directly by clients." },
-      { "id": "03", "title": "Complete the work.",       "description": "Show up, do a great job, and build your reputation." },
-      { "id": "04", "title": "Get paid securely.",       "description": "Receive your earnings directly when you fulfill orders." }
+      {
+        "id": "01",
+        "title": "Sign up and add skills.",
+        "description": "Create your profile and let people know what you can do."
+      },
+      {
+        "id": "02",
+        "title": "Find available krafts.",
+        "description": "Browse the marketplace or get booked directly by clients."
+      },
+      {
+        "id": "03",
+        "title": "Complete the work.",
+        "description": "Show up, do a great job, and build your reputation."
+      },
+      {
+        "id": "04",
+        "title": "Get paid securely.",
+        "description": "Receive your earnings directly when you fulfill orders."
+      }
     ]
   },
 
@@ -70,11 +117,26 @@
     "heading": "Trust should not be \nan afterthought.",
     "body": "You are letting someone into your home, or handing them something that matters. That deserves more than a listing and a phone number.",
     "features": [
-      { "title": "Identity verification, every Krafter.",     "desc": "Nobody appears on Kraftigo without completing identity verification first." },
-      { "title": "Credentials where the work calls for it.",  "desc": "Qualifications, insurance and business registration are checked and shown where they are relevant." },
-      { "title": "Profiles you can actually read.",           "desc": "Skills, languages, service area and completed work, so you know who you are considering before you decide." },
-      { "title": "Ratings and feedback.",                     "desc": "Reviews come from finished jobs, which keeps reputation tied to real work." },
-      { "title": "Agree first, book after.",                  "desc": "Talk through the task and settle the details before anything is confirmed." }
+      {
+        "title": "Identity verification, every Krafter.",
+        "desc": "Nobody appears on Kraftigo without completing identity verification first."
+      },
+      {
+        "title": "Credentials where the work calls for it.",
+        "desc": "Qualifications, insurance and business registration are checked and shown where they are relevant."
+      },
+      {
+        "title": "Profiles you can actually read.",
+        "desc": "Skills, languages, service area and completed work, so you know who you are considering before you decide."
+      },
+      {
+        "title": "Ratings and feedback.",
+        "desc": "Reviews come from finished jobs, which keeps reputation tied to real work."
+      },
+      {
+        "title": "Agree first, book after.",
+        "desc": "Talk through the task and settle the details before anything is confirmed."
+      }
     ]
   },
 
@@ -88,27 +150,72 @@
     "body": "Kraftigo is built for people who already have something useful to offer. Students with hours between lectures. People who have recently arrived and are building a footing here. Locals whose weekend skill is better than most people's day job. You decide what you offer, when you are available and how far you are willing to go.",
     "cta": "Become a Krafter",
     "benefits": [
-      { "title": "Work close to home.",                      "description": "Requests come from your own area, so travel time does not eat into your day." },
-      { "title": "Set your own terms.",                      "description": "Your services, your availability, your rates, agreed directly with the client." },
-      { "title": "Get found for what you actually do.",      "description": "People search for the specific help they need, and your profile shows them you can do it." },
-      { "title": "Build a reputation that stays with you.",  "description": "Verification and completed jobs build a profile that keeps bringing work." },
-      { "title": "Work in your own language.",               "description": "Connect with clients from both local and international communities." }
+      {
+        "title": "Work close to home.",
+        "description": "Requests come from your own area, so travel time does not eat into your day."
+      },
+      {
+        "title": "Set your own terms.",
+        "description": "Your services, your availability, your rates, agreed directly with the client."
+      },
+      {
+        "title": "Get found for what you actually do.",
+        "description": "People search for the specific help they need, and your profile shows them you can do it."
+      },
+      {
+        "title": "Build a reputation that stays with you.",
+        "description": "Verification and completed jobs build a profile that keeps bringing work."
+      },
+      {
+        "title": "Work in your own language.",
+        "description": "Connect with clients from both local and international communities."
+      }
     ]
   },
 
   "faq": {
     "heading": "Questions",
     "items": [
-      { "question": "What is Kraftigo?",                                        "answer": "Kraftigö is a platform connecting you with skilled artisans for your tasks." },
-      { "question": "Who is a Krafter?",                                        "answer": "A Krafter is a skilled and verified artisan or service provider on our platform." },
-      { "question": "How do I know a Krafter is who they say they are?",        "answer": "All Krafters are verified through our rigorous screening process." },
-      { "question": "What does it cost?",                                        "answer": "Joining Kraftigö is completely free. You only pay for the services you book." },
-      { "question": "Is Kraftigo available where I live?",                      "answer": "We are currently expanding our services. Join our waitlist to be notified when we launch in your area." },
-      { "question": "Can I become a Krafter?",                                  "answer": "Yes! Artisans can register early by joining our waitlist." },
-      { "question": "Do I need to speak German?",                               "answer": "Our platform supports multiple languages, and you can communicate with Krafters in your preferred language." },
-      { "question": "Is there an app?",                                         "answer": "We are working on dedicated mobile apps for iOS and Android." },
-      { "question": "What if my task is not on the list?",                      "answer": "You can create a custom task request, and relevant Krafters will be notified." },
-      { "question": "How do I get in touch?",                                   "answer": "You can reach out to our support team via the contact form on our website." }
+      {
+        "question": "What is Kraftigo?",
+        "answer": "Kraftigö is a platform connecting you with skilled artisans for your tasks."
+      },
+      {
+        "question": "Who is a Krafter?",
+        "answer": "A Krafter is a skilled and verified artisan or service provider on our platform."
+      },
+      {
+        "question": "How do I know a Krafter is who they say they are?",
+        "answer": "All Krafters are verified through our rigorous screening process."
+      },
+      {
+        "question": "What does it cost?",
+        "answer": "Joining Kraftigö is completely free. You only pay for the services you book."
+      },
+      {
+        "question": "Is Kraftigo available where I live?",
+        "answer": "We are currently expanding our services. Join our waitlist to be notified when we launch in your area."
+      },
+      {
+        "question": "Can I become a Krafter?",
+        "answer": "Yes! Artisans can register early by joining our waitlist."
+      },
+      {
+        "question": "Do I need to speak German?",
+        "answer": "Our platform supports multiple languages, and you can communicate with Krafters in your preferred language."
+      },
+      {
+        "question": "Is there an app?",
+        "answer": "We are working on dedicated mobile apps for iOS and Android."
+      },
+      {
+        "question": "What if my task is not on the list?",
+        "answer": "You can create a custom task request, and relevant Krafters will be notified."
+      },
+      {
+        "question": "How do I get in touch?",
+        "answer": "You can reach out to our support team via the contact form on our website."
+      }
     ]
   },
 
@@ -160,25 +267,58 @@
     "categories": ["General", "Client", "Krafter"],
     "faqData": {
       "General": [
-        { "question": "What is Kraftigö?",                          "answer": "Kraftigö is a platform connecting people with trusted local artisans for various services." },
-        { "question": "What services can I find on Kraftigö?",      "answer": "You can find cleaners, gardeners, tutors, hair stylists, and more." },
-        { "question": "Where is Kraftigö available?",               "answer": "Currently we are expanding across 4 cities with a focus on local neighborhoods." },
-        { "question": "How does Kraftigö ensure trust and safety?", "answer": "Every professional goes through a verification process and identity check." },
-        { "question": "Do I need to speak German to use Kraftigö?", "answer": "No. The platform supports multiple languages to make it accessible to both customers and artisans from different backgrounds." }
+        {
+          "question": "What is Kraftigö?",
+          "answer": "Kraftigö is a platform connecting people with trusted local artisans for various services."
+        },
+        {
+          "question": "What services can I find on Kraftigö?",
+          "answer": "You can find cleaners, gardeners, tutors, hair stylists, and more."
+        },
+        {
+          "question": "Where is Kraftigö available?",
+          "answer": "Currently we are expanding across 4 cities with a focus on local neighborhoods."
+        },
+        {
+          "question": "How does Kraftigö ensure trust and safety?",
+          "answer": "Every professional goes through a verification process and identity check."
+        },
+        {
+          "question": "Do I need to speak German to use Kraftigö?",
+          "answer": "No. The platform supports multiple languages to make it accessible to both customers and artisans from different backgrounds."
+        }
       ],
       "Client": [
-        { "question": "How do I book a service?", "answer": "Choose a service, compare krafters, and click book!" },
-        { "question": "How do I pay?",            "answer": "Payments are processed securely through the platform." }
+        {
+          "question": "How do I book a service?",
+          "answer": "Choose a service, compare krafters, and click book!"
+        },
+        {
+          "question": "How do I pay?",
+          "answer": "Payments are processed securely through the platform."
+        }
       ],
       "Krafter": [
-        { "question": "How do I sign up as a Krafter?", "answer": "Click 'Become a Krafter' in the nav or footer." },
-        { "question": "When do I get paid?",             "answer": "Payments are released after the service is marked complete." }
+        {
+          "question": "How do I sign up as a Krafter?",
+          "answer": "Click 'Become a Krafter' in the nav or footer."
+        },
+        {
+          "question": "When do I get paid?",
+          "answer": "Payments are released after the service is marked complete."
+        }
       ]
     }
   },
 
   "press": {
-    "categories": ["All", "Product Updates", "Press Releases", "Marketing", "Blog"],
+    "categories": [
+      "All",
+      "Product Updates",
+      "Press Releases",
+      "Marketing",
+      "Blog"
+    ],
     "noArticles": "No articles found in this category.",
     "articles": [
       {
