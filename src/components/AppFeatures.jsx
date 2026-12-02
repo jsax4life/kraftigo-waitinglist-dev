@@ -4,17 +4,29 @@ import { useLang } from "../lib/LanguageContext";
 
 // Visual-only config — no text
 const cardConfig = [
-  { bg: "bg-[#FF66001A]", pic: "/images/feat1.jpg", layout: "bottom-arrow" },
-  { bg: "bg-[#0000FF1A]", pic: "/images/feat5.jpg", layout: "top-arrow"    },
-  { bg: "bg-[#FFEB99]",   pic: "/images/feat2.jpg", layout: "bottom-arrow" },
-  { bg: "bg-[#E6F4EA]",   pic: "/images/feat3.jpg", layout: "top-arrow"    },
-  { bg: "bg-[#FFEBEB]",   pic: "/images/feat7.jpg", layout: "bottom-arrow" },
-  { type: "more",         bg: "bg-[#FF6600]"                               },
+  { bg: "bg-[#FF66001A]", pic: "/images/home2.jpg", layout: "bottom-arrow" },
+  { bg: "bg-[#0000FF1A]", pic: "/images/feat5.jpg", layout: "top-arrow" },
+  { bg: "bg-[#FFEB99]", pic: "/images/feat2.jpg", layout: "bottom-arrow" },
+  { bg: "bg-[#E6F4EA]", pic: "/images/feat1.jpg", layout: "top-arrow" },
+  { bg: "bg-[#FFEBEB]", pic: "/images/feat4.jpg", layout: "bottom-arrow" },
+  { type: "more", bg: "bg-[#FF6600]" },
 ];
 
 const ArrowIcon = ({ size = 80 }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M6 18L18 6M18 6H8M18 6V16" stroke="white" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round"/>
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M6 18L18 6M18 6H8M18 6V16"
+      stroke="white"
+      strokeWidth="3.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
   </svg>
 );
 
@@ -38,7 +50,7 @@ const AppFeatures = () => {
   // Merge visual config with translated text
   const cards = t("features.cards");
   const features = cardConfig.map((config, i) =>
-    config.type === "more" ? config : { ...config, ...cards[i] }
+    config.type === "more" ? config : { ...config, ...cards[i] },
   );
 
   const handleScroll = useCallback(() => {
@@ -69,26 +81,35 @@ const AppFeatures = () => {
     const { left, width } = bar.getBoundingClientRect();
     const thumbWidth = bar.offsetWidth / 12;
     const trackWidth = width - thumbWidth;
-    const clamped = Math.max(0, Math.min(clientX - left - thumbWidth / 2, trackWidth));
+    const clamped = Math.max(
+      0,
+      Math.min(clientX - left - thumbWidth / 2, trackWidth),
+    );
     return clamped / trackWidth;
   }, []);
 
-  const onBarMouseDown = useCallback((e) => {
-    e.preventDefault();
-    isDraggingBar.current = true;
-    if (scrollRef.current) scrollRef.current.style.scrollBehavior = "smooth";
-    const progress = getBarProgress(e.clientX);
-    setScrollProgress(progress);
-    scrollCardsToProgress(progress);
-  }, [getBarProgress, scrollCardsToProgress]);
+  const onBarMouseDown = useCallback(
+    (e) => {
+      e.preventDefault();
+      isDraggingBar.current = true;
+      if (scrollRef.current) scrollRef.current.style.scrollBehavior = "smooth";
+      const progress = getBarProgress(e.clientX);
+      setScrollProgress(progress);
+      scrollCardsToProgress(progress);
+    },
+    [getBarProgress, scrollCardsToProgress],
+  );
 
-  const onBarTouchStart = useCallback((e) => {
-    isDraggingBar.current = true;
-    if (scrollRef.current) scrollRef.current.style.scrollBehavior = "smooth";
-    const progress = getBarProgress(e.touches[0].clientX);
-    setScrollProgress(progress);
-    scrollCardsToProgress(progress);
-  }, [getBarProgress, scrollCardsToProgress]);
+  const onBarTouchStart = useCallback(
+    (e) => {
+      isDraggingBar.current = true;
+      if (scrollRef.current) scrollRef.current.style.scrollBehavior = "smooth";
+      const progress = getBarProgress(e.touches[0].clientX);
+      setScrollProgress(progress);
+      scrollCardsToProgress(progress);
+    },
+    [getBarProgress, scrollCardsToProgress],
+  );
 
   const onCardMouseDown = useCallback((e) => {
     isDraggingCards.current = true;
@@ -164,7 +185,6 @@ const AppFeatures = () => {
   return (
     <section className="py-20 md:py-32 overflow-hidden">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
-
         {/* Header */}
         <div className="flex flex-col gap-6 md:gap-8 mb-20 max-w-7xl mx-auto w-full">
           <div>
@@ -191,7 +211,11 @@ const AppFeatures = () => {
         </div>
 
         {/* SVG clip paths */}
-        <svg width="0" height="0" style={{ position: "absolute", overflow: "hidden" }}>
+        <svg
+          width="0"
+          height="0"
+          style={{ position: "absolute", overflow: "hidden" }}
+        >
           <defs>
             <clipPath id="feat-img-clip" clipPathUnits="objectBoundingBox">
               <path d="M0 0.822 C0 0.920,0.084 1,0.188 1 L0.812 1 C0.916 1,1 0.920,1 0.822 L1 0.178 C1 0.061,0.883 -0.024,0.764 0.006 L0.139 0.164 C0.057 0.185,0 0.256,0 0.336 Z" />
@@ -208,7 +232,12 @@ const AppFeatures = () => {
           onScroll={handleScroll}
           onMouseDown={onCardMouseDown}
           className="flex gap-6 md:gap-5 overflow-x-auto pb-8 scrollbar-hide snap-x snap-mandatory px-4 md:px-10"
-          style={{ scrollbarWidth: "none", msOverflowStyle: "none", cursor: "grab", userSelect: "none" }}
+          style={{
+            scrollbarWidth: "none",
+            msOverflowStyle: "none",
+            cursor: "grab",
+            userSelect: "none",
+          }}
         >
           {features.map((feature, index) => (
             <motion.div
@@ -229,42 +258,77 @@ const AppFeatures = () => {
                         style={{
                           width: `${8 + (i % 3) * 10}px`,
                           height: `${8 + (i % 3) * 10}px`,
-                          top: `${10 + (i * 17) % 80}%`,
-                          left: `${5 + (i * 23) % 90}%`,
+                          top: `${10 + ((i * 17) % 80)}%`,
+                          left: `${5 + ((i * 23) % 90)}%`,
                           opacity: 0.3 + (i % 4) * 0.15,
                         }}
                       />
                     ))}
                   </div>
-                  <p className="text-white text-[28px] md:text-[36px] font-garet font-bold leading-tight tracking-tight relative z-10" style={{ whiteSpace: "pre-line" }}>
+                  <p
+                    className="text-white text-[28px] md:text-[36px] font-garet font-bold leading-tight tracking-tight relative z-10"
+                    style={{ whiteSpace: "pre-line" }}
+                  >
                     {t("features.moreTitle")}
                   </p>
-                  <p className="text-white/60 text-[14px] mt-2 relative z-10">{t("features.moreBody")}</p>
+                  <p className="text-white/60 text-[14px] mt-2 relative z-10">
+                    {t("features.moreBody")}
+                  </p>
                 </div>
               ) : feature.layout === "bottom-arrow" ? (
                 <>
                   <div className="w-[55%] relative z-10">
-                    <h3 className="text-[19px] font-bold font-garet text-[#000000CC] mb-2 tracking-[-0.38px]">{feature.title}</h3>
-                    <p className="text-[#0B0B0B99] text-[15px] leading-relaxed pr-2">{feature.desc}</p>
+                    <h3 className="text-[19px] font-bold font-garet text-[#000000CC] mb-2 tracking-[-0.38px]">
+                      {feature.title}
+                    </h3>
+                    <p className="text-[#0B0B0B99] text-[15px] leading-relaxed pr-2">
+                      {feature.desc}
+                    </p>
                   </div>
                   <div className="absolute bottom-2 left-6">
-                    <img src="/arrow.svg" alt="icon" className="w-25 h-25 md:w-35 md:h-35" />
+                    <img
+                      src="/arrow.svg"
+                      alt="icon"
+                      className="w-25 h-25 md:w-35 md:h-35"
+                    />
                   </div>
-                  <div className="absolute right-4 top-4 bottom-4 w-[45%]" style={{ clipPath: "url(#feat-img-clip)" }}>
-                    <img src={feature.pic} alt={feature.title} className="w-full h-full object-cover" />
+                  <div
+                    className="absolute right-4 top-4 bottom-4 w-[45%]"
+                    style={{ clipPath: "url(#feat-img-clip)" }}
+                  >
+                    <img
+                      src={feature.pic}
+                      alt={feature.title}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                 </>
               ) : (
                 <>
                   <div className="absolute top-2 left-4">
-                    <img src="/arrow.svg" alt="icon" className="w-25 h-25 md:w-35 md:h-35" />
+                    <img
+                      src="/arrow.svg"
+                      alt="icon"
+                      className="w-25 h-25 md:w-35 md:h-35"
+                    />
                   </div>
                   <div className="w-[45%] absolute bottom-3 left-4 z-10">
-                    <h3 className="text-[19px] font-bold font-garet text-[#000000CC] mb-2 tracking-[-0.38px]">{feature.title}</h3>
-                    <p className="text-[#0B0B0B99] text-[15px] leading-relaxed pr-2">{feature.desc}</p>
+                    <h3 className="text-[19px] font-bold font-garet text-[#000000CC] mb-2 tracking-[-0.38px]">
+                      {feature.title}
+                    </h3>
+                    <p className="text-[#0B0B0B99] text-[15px] leading-relaxed pr-2">
+                      {feature.desc}
+                    </p>
                   </div>
-                  <div className="absolute right-4 top-4 bottom-4 w-[45%]" style={{ clipPath: "url(#feat-img-clip-flip)" }}>
-                    <img src={feature.pic} alt={feature.title} className="w-full h-full object-cover" />
+                  <div
+                    className="absolute right-4 top-4 bottom-4 w-[45%]"
+                    style={{ clipPath: "url(#feat-img-clip-flip)" }}
+                  >
+                    <img
+                      src={feature.pic}
+                      alt={feature.title}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                 </>
               )}
@@ -285,7 +349,6 @@ const AppFeatures = () => {
             transition={{ type: "tween", ease: "linear", duration: 0.1 }}
           />
         </div>
-
       </div>
     </section>
   );

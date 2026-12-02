@@ -37,11 +37,26 @@
     "sectionHeading": "Wobei können Sie \nHilfe bekommen?",
     "sectionBody": "Die alltäglichen Dinge, die sich schneller stapeln, \nals man dazu kommt. Reinigung, Gartenarbeit, \nUmzug und vieles mehr. Was auch immer es ist, \njemand in der Nähe kann es wahrscheinlich erledigen.",
     "cards": [
-      { "title": "Besorgungen",          "desc": "Einkaufsfahrten, Paketrücksendungen, Abholungen und die kleinen Aufgaben, die sich ansammeln." },
-      { "title": "Gartenarbeit",         "desc": "Rasenpflege, Pflanzen, Jäten, Heckenschnitt und saisonale Gartenarbeiten." },
-      { "title": "Umzug und Transport",  "desc": "Packen, Heben, Laden oder Dinge von einem Ort zum anderen bringen." },
-      { "title": "Reinigung",            "desc": "Grundreinigung, regelmäßige Hauspflege und Auszugsreinigungen." },
-      { "title": "Außenbereich",         "desc": "Terrassenreinigung, Dachrinnenreinigung und Außenhauspflege." }
+      {
+        "title": "Besorgungen",
+        "desc": "Einkaufsfahrten, Paketrücksendungen, Abholungen und die kleinen Aufgaben, die sich ansammeln."
+      },
+      {
+        "title": "Gartenarbeit",
+        "desc": "Rasenpflege, Pflanzen, Jäten, Heckenschnitt und saisonale Gartenarbeiten."
+      },
+      {
+        "title": "Umzug und Transport",
+        "desc": "Packen, Heben, Laden oder Dinge von einem Ort zum anderen bringen."
+      },
+      {
+        "title": "Reinigung",
+        "desc": "Grundreinigung, regelmäßige Hauspflege und Auszugsreinigungen."
+      },
+      {
+        "title": "Babysitting",
+        "desc": "Hilfe bei der Kindertauf, einschließlich Überwachung und engagierenden Aktivitäten."
+      }
     ],
     "moreTitle": "und noch\nviel mehr.",
     "moreBody": "Egal welche Aufgabe, wir haben jemanden dafür."
@@ -53,16 +68,48 @@
     "krafterTab": "Krafter",
     "findKrafter": "Krafter finden",
     "client": [
-      { "id": "01", "title": "Sagen Sie, was Sie brauchen.",     "description": "Beschreiben Sie die Aufgabe und Ihren Standort." },
-      { "id": "02", "title": "Sehen Sie, wer in der Nähe ist.", "description": "Durchsuchen Sie verifizierte Krafter in Ihrer Nähe mit Fähigkeiten, Sprachen, Verfügbarkeit und Bewertungen." },
-      { "id": "03", "title": "Besprechen Sie die Details.",      "description": "Schreiben Sie direkt und einigen Sie sich auf Umfang, Zeitplan und Preis, bevor etwas bestätigt wird." },
-      { "id": "04", "title": "Erledigt.",                       "description": "Buchen Sie den Termin und widmen Sie sich wieder Ihrem Alltag." }
+      {
+        "id": "01",
+        "title": "Sagen Sie, was Sie brauchen.",
+        "description": "Beschreiben Sie die Aufgabe und Ihren Standort."
+      },
+      {
+        "id": "02",
+        "title": "Sehen Sie, wer in der Nähe ist.",
+        "description": "Durchsuchen Sie verifizierte Krafter in Ihrer Nähe mit Fähigkeiten, Sprachen, Verfügbarkeit und Bewertungen."
+      },
+      {
+        "id": "03",
+        "title": "Besprechen Sie die Details.",
+        "description": "Schreiben Sie direkt und einigen Sie sich auf Umfang, Zeitplan und Preis, bevor etwas bestätigt wird."
+      },
+      {
+        "id": "04",
+        "title": "Erledigt.",
+        "description": "Buchen Sie den Termin und widmen Sie sich wieder Ihrem Alltag."
+      }
     ],
     "krafter": [
-      { "id": "01", "title": "Registrieren Sie sich und geben Sie Ihre Fähigkeiten an.", "description": "Erstellen Sie Ihr Profil und zeigen Sie, was Sie können." },
-      { "id": "02", "title": "Verfügbare Aufträge finden.",                              "description": "Durchsuchen Sie den Marktplatz oder lassen Sie sich direkt von Auftraggebern buchen." },
-      { "id": "03", "title": "Arbeit erledigen.",                                        "description": "Erscheinen Sie pünktlich, leisten Sie hervorragende Arbeit und bauen Sie Ihren Ruf auf." },
-      { "id": "04", "title": "Sicher bezahlt werden.",                                   "description": "Erhalten Sie Ihre Vergütung direkt, wenn Sie Aufträge abschließen." }
+      {
+        "id": "01",
+        "title": "Registrieren Sie sich und geben Sie Ihre Fähigkeiten an.",
+        "description": "Erstellen Sie Ihr Profil und zeigen Sie, was Sie können."
+      },
+      {
+        "id": "02",
+        "title": "Verfügbare Aufträge finden.",
+        "description": "Durchsuchen Sie den Marktplatz oder lassen Sie sich direkt von Auftraggebern buchen."
+      },
+      {
+        "id": "03",
+        "title": "Arbeit erledigen.",
+        "description": "Erscheinen Sie pünktlich, leisten Sie hervorragende Arbeit und bauen Sie Ihren Ruf auf."
+      },
+      {
+        "id": "04",
+        "title": "Sicher bezahlt werden.",
+        "description": "Erhalten Sie Ihre Vergütung direkt, wenn Sie Aufträge abschließen."
+      }
     ]
   },
 
@@ -70,11 +117,26 @@
     "heading": "Vertrauen sollte keine \nNebensache sein.",
     "body": "Sie lassen jemanden in Ihr Zuhause oder übergeben ihm etwas Wichtiges. Das verdient mehr als eine Anzeige und eine Telefonnummer.",
     "features": [
-      { "title": "Identitätsverifizierung bei jedem Krafter.",   "desc": "Niemand erscheint auf Kraftigo, ohne zuvor eine Identitätsverifizierung abgeschlossen zu haben." },
-      { "title": "Nachweise, wo die Arbeit es verlangt.",        "desc": "Qualifikationen, Versicherungen und Gewerbeanmeldungen werden geprüft und dort angezeigt, wo sie relevant sind." },
-      { "title": "Profile, die man wirklich lesen kann.",         "desc": "Fähigkeiten, Sprachen, Einsatzgebiet und abgeschlossene Aufträge, damit Sie wissen, wen Sie in Betracht ziehen." },
-      { "title": "Bewertungen und Feedback.",                     "desc": "Bewertungen entstehen aus abgeschlossenen Aufträgen, so bleibt der Ruf an echte Arbeit geknüpft." },
-      { "title": "Erst einigen, dann buchen.",                    "desc": "Besprechen Sie die Aufgabe und klären Sie alle Details, bevor etwas bestätigt wird." }
+      {
+        "title": "Identitätsverifizierung bei jedem Krafter.",
+        "desc": "Niemand erscheint auf Kraftigo, ohne zuvor eine Identitätsverifizierung abgeschlossen zu haben."
+      },
+      {
+        "title": "Nachweise, wo die Arbeit es verlangt.",
+        "desc": "Qualifikationen, Versicherungen und Gewerbeanmeldungen werden geprüft und dort angezeigt, wo sie relevant sind."
+      },
+      {
+        "title": "Profile, die man wirklich lesen kann.",
+        "desc": "Fähigkeiten, Sprachen, Einsatzgebiet und abgeschlossene Aufträge, damit Sie wissen, wen Sie in Betracht ziehen."
+      },
+      {
+        "title": "Bewertungen und Feedback.",
+        "desc": "Bewertungen entstehen aus abgeschlossenen Aufträgen, so bleibt der Ruf an echte Arbeit geknüpft."
+      },
+      {
+        "title": "Erst einigen, dann buchen.",
+        "desc": "Besprechen Sie die Aufgabe und klären Sie alle Details, bevor etwas bestätigt wird."
+      }
     ]
   },
 
@@ -88,27 +150,72 @@
     "body": "Kraftigo ist für Menschen entwickelt, die bereits etwas Nützliches anzubieten haben. Studierende mit freien Stunden zwischen Vorlesungen. Menschen, die neu angekommen sind und hier Fuß fassen möchten. Einheimische, deren Fähigkeit am Wochenende besser ist als der Hauptberuf der meisten. Sie entscheiden, was Sie anbieten, wann Sie verfügbar sind und wie weit Sie bereit sind zu gehen.",
     "cta": "Krafter werden",
     "benefits": [
-      { "title": "In der Nähe arbeiten.",                            "description": "Anfragen kommen aus Ihrer Gegend, so geht keine Zeit für Fahrtzeiten verloren." },
-      { "title": "Eigene Konditionen festlegen.",                   "description": "Ihre Leistungen, Ihre Verfügbarkeit, Ihre Preise, direkt mit dem Auftraggeber vereinbart." },
-      { "title": "Gefunden werden für das, was Sie wirklich tun.", "description": "Auftraggeber suchen nach der spezifischen Hilfe, die sie brauchen, und Ihr Profil zeigt ihnen, dass Sie es können." },
-      { "title": "Einen Ruf aufbauen, der bleibt.",                 "description": "Verifizierung und abgeschlossene Aufträge bauen ein Profil auf, das weiter Aufträge bringt." },
-      { "title": "In Ihrer Sprache arbeiten.",                      "description": "Verbinden Sie sich mit Auftraggebern aus lokalen und internationalen Gemeinschaften." }
+      {
+        "title": "In der Nähe arbeiten.",
+        "description": "Anfragen kommen aus Ihrer Gegend, so geht keine Zeit für Fahrtzeiten verloren."
+      },
+      {
+        "title": "Eigene Konditionen festlegen.",
+        "description": "Ihre Leistungen, Ihre Verfügbarkeit, Ihre Preise, direkt mit dem Auftraggeber vereinbart."
+      },
+      {
+        "title": "Gefunden werden für das, was Sie wirklich tun.",
+        "description": "Auftraggeber suchen nach der spezifischen Hilfe, die sie brauchen, und Ihr Profil zeigt ihnen, dass Sie es können."
+      },
+      {
+        "title": "Einen Ruf aufbauen, der bleibt.",
+        "description": "Verifizierung und abgeschlossene Aufträge bauen ein Profil auf, das weiter Aufträge bringt."
+      },
+      {
+        "title": "In Ihrer Sprache arbeiten.",
+        "description": "Verbinden Sie sich mit Auftraggebern aus lokalen und internationalen Gemeinschaften."
+      }
     ]
   },
 
   "faq": {
     "heading": "Häufige Fragen",
     "items": [
-      { "question": "Was ist Kraftigo?",                                                          "answer": "Kraftigö ist eine Plattform, die Sie mit erfahrenen Handwerkern für Ihre Aufgaben verbindet." },
-      { "question": "Wer ist ein Krafter?",                                                       "answer": "Ein Krafter ist ein qualifizierter und verifizierter Handwerker oder Dienstleister auf unserer Plattform." },
-      { "question": "Woher weiß ich, dass ein Krafter der ist, der er behauptet zu sein?",        "answer": "Alle Krafter werden durch unseren Überprüfungsprozess verifiziert." },
-      { "question": "Was kostet es?",                                                             "answer": "Die Registrierung bei Kraftigö ist völlig kostenlos. Sie zahlen nur für die Leistungen, die Sie buchen." },
-      { "question": "Ist Kraftigo in meiner Nähe verfügbar?",                                    "answer": "Wir weiten unsere Dienste derzeit aus. Tragen Sie sich in unsere Warteliste ein, um benachrichtigt zu werden, wenn wir in Ihrer Region starten." },
-      { "question": "Kann ich Krafter werden?",                                                   "answer": "Ja. Handwerker können sich frühzeitig registrieren, indem sie unserer Warteliste beitreten." },
-      { "question": "Muss ich Deutsch sprechen?",                                                 "answer": "Unsere Plattform unterstützt mehrere Sprachen, und Sie können mit Kraftern in Ihrer bevorzugten Sprache kommunizieren." },
-      { "question": "Gibt es eine App?",                                                          "answer": "Wir arbeiten an mobilen Apps für iOS und Android." },
-      { "question": "Was, wenn meine Aufgabe nicht auf der Liste steht?",                        "answer": "Sie können eine individuelle Aufgabenanfrage erstellen, und relevante Krafter werden benachrichtigt." },
-      { "question": "Wie kann ich Kontakt aufnehmen?",                                           "answer": "Sie können unser Support-Team über das Kontaktformular auf unserer Website erreichen." }
+      {
+        "question": "Was ist Kraftigo?",
+        "answer": "Kraftigö ist eine Plattform, die Sie mit erfahrenen Handwerkern für Ihre Aufgaben verbindet."
+      },
+      {
+        "question": "Wer ist ein Krafter?",
+        "answer": "Ein Krafter ist ein qualifizierter und verifizierter Handwerker oder Dienstleister auf unserer Plattform."
+      },
+      {
+        "question": "Woher weiß ich, dass ein Krafter der ist, der er behauptet zu sein?",
+        "answer": "Alle Krafter werden durch unseren Überprüfungsprozess verifiziert."
+      },
+      {
+        "question": "Was kostet es?",
+        "answer": "Die Registrierung bei Kraftigö ist völlig kostenlos. Sie zahlen nur für die Leistungen, die Sie buchen."
+      },
+      {
+        "question": "Ist Kraftigo in meiner Nähe verfügbar?",
+        "answer": "Wir weiten unsere Dienste derzeit aus. Tragen Sie sich in unsere Warteliste ein, um benachrichtigt zu werden, wenn wir in Ihrer Region starten."
+      },
+      {
+        "question": "Kann ich Krafter werden?",
+        "answer": "Ja. Handwerker können sich frühzeitig registrieren, indem sie unserer Warteliste beitreten."
+      },
+      {
+        "question": "Muss ich Deutsch sprechen?",
+        "answer": "Unsere Plattform unterstützt mehrere Sprachen, und Sie können mit Kraftern in Ihrer bevorzugten Sprache kommunizieren."
+      },
+      {
+        "question": "Gibt es eine App?",
+        "answer": "Wir arbeiten an mobilen Apps für iOS und Android."
+      },
+      {
+        "question": "Was, wenn meine Aufgabe nicht auf der Liste steht?",
+        "answer": "Sie können eine individuelle Aufgabenanfrage erstellen, und relevante Krafter werden benachrichtigt."
+      },
+      {
+        "question": "Wie kann ich Kontakt aufnehmen?",
+        "answer": "Sie können unser Support-Team über das Kontaktformular auf unserer Website erreichen."
+      }
     ]
   },
 
@@ -160,25 +267,58 @@
     "categories": ["Allgemein", "Auftraggeber", "Krafter"],
     "faqData": {
       "Allgemein": [
-        { "question": "Was ist Kraftigö?",                                    "answer": "Kraftigö ist eine Plattform, die Personen mit vertrauenswürdigen lokalen Handwerkern für verschiedene Dienstleistungen verbindet." },
-        { "question": "Welche Dienstleistungen finde ich auf Kraftigö?",     "answer": "Sie finden Reinigungskräfte, Gärtner, Nachhilfelehrer, Friseure und vieles mehr." },
-        { "question": "Wo ist Kraftigö verfügbar?",                          "answer": "Wir weiten unsere Dienste derzeit auf 4 Städte aus, mit Schwerpunkt auf lokale Nachbarschaften." },
-        { "question": "Wie stellt Kraftigö Vertrauen und Sicherheit sicher?","answer": "Jede Fachkraft durchläuft einen Verifizierungsprozess und eine Identitätsprüfung." },
-        { "question": "Muss ich Deutsch sprechen, um Kraftigö zu nutzen?",   "answer": "Nein. Die Plattform unterstützt mehrere Sprachen, um sie für Kunden und Handwerker aus verschiedenen Hintergründen zugänglich zu machen." }
+        {
+          "question": "Was ist Kraftigö?",
+          "answer": "Kraftigö ist eine Plattform, die Personen mit vertrauenswürdigen lokalen Handwerkern für verschiedene Dienstleistungen verbindet."
+        },
+        {
+          "question": "Welche Dienstleistungen finde ich auf Kraftigö?",
+          "answer": "Sie finden Reinigungskräfte, Gärtner, Nachhilfelehrer, Friseure und vieles mehr."
+        },
+        {
+          "question": "Wo ist Kraftigö verfügbar?",
+          "answer": "Wir weiten unsere Dienste derzeit auf 4 Städte aus, mit Schwerpunkt auf lokale Nachbarschaften."
+        },
+        {
+          "question": "Wie stellt Kraftigö Vertrauen und Sicherheit sicher?",
+          "answer": "Jede Fachkraft durchläuft einen Verifizierungsprozess und eine Identitätsprüfung."
+        },
+        {
+          "question": "Muss ich Deutsch sprechen, um Kraftigö zu nutzen?",
+          "answer": "Nein. Die Plattform unterstützt mehrere Sprachen, um sie für Kunden und Handwerker aus verschiedenen Hintergründen zugänglich zu machen."
+        }
       ],
       "Auftraggeber": [
-        { "question": "Wie buche ich eine Dienstleistung?", "answer": "Wählen Sie eine Dienstleistung, vergleichen Sie Krafter und klicken Sie auf Buchen." },
-        { "question": "Wie bezahle ich?",                   "answer": "Zahlungen werden sicher über die Plattform abgewickelt." }
+        {
+          "question": "Wie buche ich eine Dienstleistung?",
+          "answer": "Wählen Sie eine Dienstleistung, vergleichen Sie Krafter und klicken Sie auf Buchen."
+        },
+        {
+          "question": "Wie bezahle ich?",
+          "answer": "Zahlungen werden sicher über die Plattform abgewickelt."
+        }
       ],
       "Krafter": [
-        { "question": "Wie registriere ich mich als Krafter?", "answer": "Klicken Sie auf Krafter werden in der Navigation oder im Footer." },
-        { "question": "Wann werde ich bezahlt?",               "answer": "Zahlungen werden freigegeben, nachdem die Dienstleistung als abgeschlossen markiert wurde." }
+        {
+          "question": "Wie registriere ich mich als Krafter?",
+          "answer": "Klicken Sie auf Krafter werden in der Navigation oder im Footer."
+        },
+        {
+          "question": "Wann werde ich bezahlt?",
+          "answer": "Zahlungen werden freigegeben, nachdem die Dienstleistung als abgeschlossen markiert wurde."
+        }
       ]
     }
   },
 
   "press": {
-    "categories": ["Alle", "Produktupdates", "Pressemitteilungen", "Marketing", "Blog"],
+    "categories": [
+      "Alle",
+      "Produktupdates",
+      "Pressemitteilungen",
+      "Marketing",
+      "Blog"
+    ],
     "noArticles": "Keine Artikel in dieser Kategorie gefunden.",
     "articles": [
       {
